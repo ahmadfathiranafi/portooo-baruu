@@ -1,8 +1,8 @@
 (() => {
-  const ORDER = ['sudut-pnj','majalah','euphoria','3d','ruang-suci','chatime','ebook','lebaran-kamera','stop-harassment','pena','paskah','dirgahayu','monopoli','kenaikan','ardentia','food-waste','mono-life','kuliah-umum','waisak','gabut','idul-adha','bakulan','jumat-agung','risol','tahun-baru-islam','infografis','last-day','pasca-ramadhan','pesan-bisa','donasi','forum-kerohanian','ppdb','forum-koordinasi','mpls'];
+  const ORDER = ['hmgp-anggota','hmgp-live-report','passage-of-history','sudut-pnj','majalah','euphoria','3d','ruang-suci','chatime','ebook','lebaran-kamera','stop-harassment','pena','paskah','dirgahayu','monopoli','kenaikan','ardentia','food-waste','mono-life','kuliah-umum','waisak','gabut','idul-adha','bakulan','jumat-agung','risol','tahun-baru-islam','infografis','last-day','pasca-ramadhan','pesan-bisa','donasi','forum-kerohanian','ppdb','forum-koordinasi','mpls'];
   const POSTS = (window.WORKS || []).slice().sort((a, b) => (ORDER.indexOf(a.id) + 1 || 99) - (ORDER.indexOf(b.id) + 1 || 99));
   const EXTRA = [{ id: 'serti', t: 'Sertifikat Panitia', c: 'Kuliah Umum TRCG3D', cat: 'event', y: '2026', d: 'Sertifikat penghargaan sebagai panitia kuliah umum The Future of Printing.', f: [['serti', 720, 509]] }];
-  const READ = new Set(['ebook']); // dibuka di reader atas-bawah, bukan carousel
+  const READ = new Set(['ebook', 'passage-of-history']); // dibuka di reader atas-bawah, bukan carousel
   const byId = Object.fromEntries([...POSTS, ...EXTRA].map(p => [p.id, p]));
   const CATS = [
     ['all', 'Semua', null], ['social', 'Social Media', 'bem-65'], ['editorial', 'Editorial', 'majalh-p1'],

@@ -354,7 +354,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ed-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); gap: 20px 48px; align-items: end; margin-bottom: clamp(40px, 6vw, 72px); }
 .ed-head .sec-title { margin-top: 14px; }
 .ed-lede { color: var(--band-muted); max-width: 40ch; }
-.pubs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
+.pubs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3.5vw, 48px); }
 .pub { display: grid; gap: 22px; text-align: left; min-width: 0; }
 .stack { position: relative; display: block; aspect-ratio: 5 / 4; border-radius: 6px; background: color-mix(in srgb, var(--band-fg) 5%, transparent); overflow: hidden; }
 .sheet { position: absolute; left: 50%; top: 50%; height: 80%; width: auto; aspect-ratio: 509 / 720; translate: -50% -50%; box-shadow: 0 24px 40px -20px rgb(0 0 0 / .7); transition: transform .8s var(--ease-out); }
